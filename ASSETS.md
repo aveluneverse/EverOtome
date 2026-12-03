@@ -26,3 +26,5 @@ These assets are original artwork. **All rights reserved (c) 2026 aveluneverse.*
 - Use them as training data for machine learning models
 
 When deploying your own instance, replace the sample character and demo CG with your own assets.
+
+The sample characters also appear in the music project RYECLOVE. That use is licensed separately by the rights holder and does not change the terms above for anyone else.
