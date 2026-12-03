@@ -1,6 +1,6 @@
 # Asset License
 
-The **source code** of EverOtome is licensed under the MIT License (see [LICENSE](LICENSE)).
+The **source code** of EverOtome is licensed under the MIT License (see [LICENSE](LICENSE)). The same license covers the five interface themes under `engine/assets/themes/` (room backgrounds, compasses and Chat Log frames) and the placeholder ringtone `engine/assets/sample/ring.mp3`.
 
 The following **assets are NOT covered by the MIT License**:
 
@@ -16,6 +16,7 @@ These assets are original artwork. **All rights reserved (c) 2026 aveluneverse.*
 ## What you may do
 
 - Run and view these assets as bundled with this project, including inside forks of this repository, for preview and evaluation purposes. Keeping them in a fork is fine; lifting them out of it is not.
+- Leave the demo furniture, the Character Lab backdrop, and the favicons and app icons in place when you deploy your own instance, as long as they stay unmodified. The limits below still apply to them.
 
 ## What you may not do
 
